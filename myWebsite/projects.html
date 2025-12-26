@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dishani | Projects</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #ffe6f0, #fff0f5); /* soft pink to white */
+            color: #4a2f3e; /* dark pinkish brown for readability */
+            min-height: 100vh;
+        }
+
+        /* Navbar */
+        nav {
+            background: rgba(255,182,193,0.85); /* semi-transparent pink */
+            padding: 15px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: 600;
+            color: #fff0f5; /* soft white */
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+        }
+
+        nav ul li {
+            margin-left: 25px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #fff0f5;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #ff69b4; /* vibrant pink */
+        }
+
+        /* Projects Section */
+        .projects {
+            padding: 100px 60px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 50px;
+            color: #ff69b4; /* pink highlight */
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .project-card {
+            background: rgba(255,182,193,0.15); /* light pink card */
+            padding: 25px;
+            border-radius: 15px;
+            border: 1px solid rgba(255,182,193,0.3);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .project-card:hover {
+            transform: translateY(-6px) scale(1.02);
+            box-shadow: 0 10px 25px rgba(255,105,180,0.3);
+        }
+
+        .project-card h3 {
+            color: #ff69b4;
+            margin-bottom: 10px;
+            font-size: 20px;
+        }
+
+        .project-card p {
+            font-size: 14px;
+            color: #a64d79; /* soft dark pink */
+            line-height: 1.5;
+            margin-bottom: 12px;
+        }
+
+        .project-card a {
+            text-decoration: none;
+            background: #ffb6c1; /* light pink button */
+            color: #4a2f3e;
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-weight: 500;
+            text-align: center;
+            display: inline-block;
+            transition: 0.3s;
+        }
+
+        .project-card a:hover {
+            background: #ff69b4; /* vibrant pink on hover */
+            color: #fff0f5;
+        }
+
+        /* Tech Tags */
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-bottom: 10px;
+        }
+
+        .tag {
+            background: #ffb6c1;
+            color: #4a2f3e;
+            padding: 2px 8px;
+            font-size: 12px;
+            border-radius: 12px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+            color: #a64d79;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .projects {
+                padding: 60px 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <div class="logo">Dishani</div>
+    <ul>
+        <li><a href="frist.html">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+    </ul>
+</nav>
+
+<section class="projects">
+    <h2 class="section-title">My Projects</h2>
+
+    <div class="project-grid">
+
+        <div class="project-card">
+            <h3>Glamora 💇‍♀️</h3>
+            <div class="tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">PHP</span>
+            </div>
+            <p>Salon management system built as my first year project with booking and admin features.</p>
+            <a href="https://github.com/dish32/glamora.git" target="_blank">View on GitHub</a>
+        </div>
+
+        <div class="project-card">
+            <h3>TicketTracker 🚦</h3>
+            <div class="tags">
+                <span class="tag">Java</span>
+                <span class="tag">Swing</span>
+                <span class="tag">LinkedList</span>
+            </div>
+            <p>Java Swing app to add, pay, delete and search traffic fines using linked list.</p>
+            <a href="https://github.com/dish32/TicketTracker.git" target="_blank">View on GitHub</a>
+        </div>
+
+        <div class="project-card">
+            <h3>ChefBot 🤖</h3>
+            <div class="tags">
+                <span class="tag">IoT</span>
+                <span class="tag">Arduino</span>
+                <span class="tag">Mobile App</span>
+            </div>
+            <p>IoT based smart gas cooker system with mobile app for automation and safety.</p>
+            <a href="https://github.com/dish32/IoT-CW.git" target="_blank">View on GitHub</a>
+        </div>
+
+        <div class="project-card">
+            <h3>RiskTrack 🦟</h3>
+            <div class="tags">
+                <span class="tag">Python</span>
+                <span class="tag">Data Science</span>
+                <span class="tag">Machine Learning</span>
+            </div>
+            <p>Dengue risk prediction system using Python with prevention tips and nearby hospitals info.</p>
+            <a href="https://github.com/dish32/RiskTrack.git" target="_blank">View on GitHub</a>
+        </div>
+
+        <div class="project-card">
+            <h3>Wire Cutting Robot ⚙️</h3>
+            <div class="tags">
+                <span class="tag">Arduino</span>
+                <span class="tag">Electronics</span>
+            </div>
+            <p>Arduino based wire cutting robot developed for automation projects.</p>
+            <a href="https://github.com/dish32/WireCuttinRobot.git" target="_blank">View on GitHub</a>
+        </div>
+
+        <div class="project-card">
+            <h3>CreditWise 💳</h3>
+            <div class="tags">
+                <span class="tag">Python</span>
+                <span class="tag">Machine Learning</span>
+                <span class="tag">Data Analysis</span>
+            </div>
+            <p>Loan approval prediction system with machine learning and confusion matrix analysis.</p>
+            <a href="https://github.com/dish32/CreaditWise.git" target="_blank">View on GitHub</a>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    © 2025 Dishani | Projects Portfolio
+</footer>
+
+</body>
+</html>
